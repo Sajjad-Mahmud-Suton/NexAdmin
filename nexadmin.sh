@@ -450,19 +450,19 @@ main_menu() {
         printf "  %s3)%s Top 10 CPU / RAM Processes\n" "${COLOR_CYAN}" "${COLOR_RESET}"
         printf "  %s4)%s Search Process / Process Details\n" "${COLOR_CYAN}" "${COLOR_RESET}"
         printf "  %s5)%s Process Manager (Kill / Renice / Signals)\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf "  %s6)%s Network Info & Socket Inspector\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf "  %s7)%s Backup & Restore Manager\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf "  %s8)%s User & Group Management\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf "  %s9)%s System & Security Log Viewer\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf " %s10)%s Alerts & Threshold Monitor\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf " %s11)%s History & Health Reports\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf " %s12)%s CPU Scheduling Simulator %s[C Engine: FCFS/SJF/RR]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
-        printf " %s13)%s Page Replacement Simulator %s[C Engine: FIFO/LRU/OPT]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
-        printf " %s14)%s Deadlock Detection Simulator %s[C Engine: Banker's]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
-        printf " %s15)%s Settings & Configuration\n" "${COLOR_CYAN}" "${COLOR_RESET}"
-        printf " %s16)%s Exit NexAdmin\n" "${COLOR_RED}" "${COLOR_RESET}"
+        # Hidden temporarily: Network Info & Socket Inspector (was 6)
+        printf "  %s6)%s Backup & Restore Manager\n" "${COLOR_CYAN}" "${COLOR_RESET}"
+        # Hidden temporarily: User & Group Management (was 8)
+        printf "  %s7)%s System & Security Log Viewer\n" "${COLOR_CYAN}" "${COLOR_RESET}"
+        # Hidden temporarily: Alerts & Threshold Monitor (was 10)
+        printf "  %s8)%s History & Health Reports\n" "${COLOR_CYAN}" "${COLOR_RESET}"
+        printf "  %s9)%s CPU Scheduling Simulator %s[C Engine: FCFS/SJF/RR]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
+        printf " %s10)%s Page Replacement Simulator %s[C Engine: FIFO/LRU/OPT]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
+        printf " %s11)%s Deadlock Detection Simulator %s[C Engine: Banker's]%s\n" "${COLOR_GREEN}" "${COLOR_RESET}" "${COLOR_DIM}" "${COLOR_RESET}"
+        # Hidden temporarily: Settings & Configuration (was 15)
+        printf " %s12)%s Exit NexAdmin\n" "${COLOR_RED}" "${COLOR_RESET}"
         printf "%s--------------------------------------------------------------------------------%s\n" "${COLOR_DIM}" "${COLOR_RESET}"
-        printf "Select an option [1-16]: "
+        printf "Select an option [1-12]: "
 
         if ! read -r choice; then
             printf "\n%s[NOTICE] End-of-file received on input stream. Exiting NexAdmin.%s\n" "${COLOR_YELLOW}" "${COLOR_RESET}"
@@ -471,7 +471,7 @@ main_menu() {
 
         # Input validation: check non-numeric or out of range
         if ! is_number "${choice}"; then
-            printf "%s[ERROR] Non-numeric input. Please select a valid option (1-16).%s\n" "${COLOR_RED}" "${COLOR_RESET}"
+            printf "%s[ERROR] Non-numeric input. Please select a valid option (1-12).%s\n" "${COLOR_RED}" "${COLOR_RESET}"
             sleep 1.2
             continue
         fi
@@ -482,17 +482,17 @@ main_menu() {
             3)  menu_top_processes ;;
             4)  menu_search_process ;;
             5)  menu_process_manager ;;
-            6)  menu_network_info ;;
-            7)  menu_backup_restore ;;
-            8)  menu_user_management ;;
-            9)  menu_log_viewer ;;
-            10) menu_alerts ;;
-            11) menu_history_reports ;;
-            12) launch_c_simulator "scheduler" "CPU Scheduling Simulator" ;;
-            13) launch_c_simulator "paging" "Page Replacement Simulator" ;;
-            14) launch_c_simulator "deadlock" "Deadlock / Banker's Algorithm Simulator" ;;
-            15) menu_settings ;;
-            16)
+            # 6) menu_network_info ;;
+            6)  menu_backup_restore ;;
+            # 8) menu_user_management ;;
+            7)  menu_log_viewer ;;
+            # 10) menu_alerts ;;
+            8)  menu_history_reports ;;
+            9)  launch_c_simulator "scheduler" "CPU Scheduling Simulator" ;;
+            10) launch_c_simulator "paging" "Page Replacement Simulator" ;;
+            11) launch_c_simulator "deadlock" "Deadlock / Banker's Algorithm Simulator" ;;
+            # 15) menu_settings ;;
+            12)
                 if confirm "Are you sure you want to exit NexAdmin?" "y"; then
                     log_action "User logged out of NexAdmin"
                     printf "\n%sThank you for using NexAdmin. Goodbye!%s\n\n" "${COLOR_GREEN}" "${COLOR_RESET}"
@@ -500,7 +500,7 @@ main_menu() {
                 fi
                 ;;
             *)
-                printf "%s[ERROR] Choice out of range! Please choose between 1 and 16.%s\n" "${COLOR_RED}" "${COLOR_RESET}"
+                printf "%s[ERROR] Choice out of range! Please choose between 1 and 12.%s\n" "${COLOR_RED}" "${COLOR_RESET}"
                 sleep 1.2
                 ;;
         esac

@@ -32,3 +32,57 @@
 [2026-11-20 23:09:11] USER:sajjad-mahmud ACTION:Launched C simulator: Page Replacement Simulator (/run/media/sajjad-mahmud/Software/University Resources/NextAdmin/nexadmin/bin/paging)
 [2026-11-20 23:10:49] USER:sajjad-mahmud ACTION:Session terminated cleanly
 [2026-11-20 23:10:50] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 17:53:27] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-10 17:53:36] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-10 17:53:45] USER:sajjad-mahmud ACTION:Viewed Live System Monitor
+[2026-12-10 17:54:26] USER:sajjad-mahmud ACTION:Launched C simulator: CPU Scheduling Simulator (/run/media/sajjad-mahmud/Software/University Resources/NextAdmin/nexadmin/bin/scheduler)
+[2026-12-10 17:54:37] USER:sajjad-mahmud ACTION:Finished session in C simulator: CPU Scheduling Simulator
+[2026-12-10 17:55:11] USER:sajjad-mahmud ACTION:Launched C simulator: Page Replacement Simulator (/run/media/sajjad-mahmud/Software/University Resources/NextAdmin/nexadmin/bin/paging)
+[2026-12-10 17:55:39] USER:sajjad-mahmud ACTION:Finished session in C simulator: Page Replacement Simulator
+[2026-12-10 17:55:47] USER:sajjad-mahmud ACTION:Launched C simulator: CPU Scheduling Simulator (/run/media/sajjad-mahmud/Software/University Resources/NextAdmin/nexadmin/bin/scheduler)
+[2026-12-10 17:56:23] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 17:56:23] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 17:56:57] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-10 17:57:00] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-10 17:57:07] USER:sajjad-mahmud ACTION:Accessed Backup & Restore Manager
+[2026-12-10 17:58:58] USER:sajjad-mahmud ACTION:User logged out of NexAdmin
+[2026-12-10 17:58:58] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 18:00:26] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-10 18:00:30] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-10 18:05:59] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 18:06:00] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 19:54:57] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-10 19:55:06] USER:sajjad-mahmud ACTION:Failed login attempt (1/3)
+[2026-12-10 19:55:10] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-10 20:27:47] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-10 20:27:51] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-10 20:27:57] USER:sajjad-mahmud ACTION:Viewed Live System Monitor
+[2026-12-10 20:28:26] USER:sajjad-mahmud ACTION:Viewed Process List
+[2026-12-10 20:28:40] USER:sajjad-mahmud ACTION:Viewed Top 10 CPU/RAM Processes
+[2026-12-10 20:29:14] USER:sajjad-mahmud ACTION:Accessed Search Process / Process Details
+[2026-12-10 20:30:26] USER:sajjad-mahmud ACTION:Opened Process Manager
+[2026-12-10 20:31:48] USER:sajjad-mahmud ACTION:Accessed Network Info
+[2026-12-10 20:32:21] USER:sajjad-mahmud ACTION:Accessed Backup & Restore Manager
+[2026-12-10 20:32:40] USER:sajjad-mahmud ACTION:Accessed User Management
+[2026-12-10 21:15:08] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-10 21:15:08] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:30:33] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-13 00:30:37] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-13 00:30:55] USER:sajjad-mahmud ACTION:Accessed Alerts Menu
+[2026-12-13 00:31:07] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:31:07] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:31:43] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-13 00:31:47] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-13 00:32:13] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:32:13] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:32:19] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-13 00:32:22] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-13 00:32:36] USER:sajjad-mahmud ACTION:Launched C simulator: Deadlock / Banker's Algorithm Simulator (/run/media/sajjad-mahmud/Software/University Resources/NextAdmin/nexadmin/bin/deadlock)
+[2026-12-13 00:32:48] USER:sajjad-mahmud ACTION:Finished session in C simulator: Deadlock / Banker's Algorithm Simulator
+[2026-12-13 00:33:28] USER:sajjad-mahmud ACTION:Accessed User Management
+[2026-12-13 00:37:35] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:37:35] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 00:37:45] USER:sajjad-mahmud ACTION:NexAdmin started
+[2026-12-13 00:37:48] USER:sajjad-mahmud ACTION:Successful login authentication
+[2026-12-13 01:09:44] USER:sajjad-mahmud ACTION:Session terminated cleanly
+[2026-12-13 01:09:44] USER:sajjad-mahmud ACTION:Session terminated cleanly
