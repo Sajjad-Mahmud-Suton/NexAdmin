@@ -8,6 +8,7 @@
 #          comprehensive system health audit reports.
 # ==============================================================================
 
+BASE_DIR="${BASE_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)}"
 HISTORY_CSV="${BASE_DIR}/data/history.csv"
 RECORDER_PID_FILE="${BASE_DIR}/data/.history_recorder.pid"
 REPORTS_DIR="${BASE_DIR}/reports"
@@ -336,3 +337,15 @@ menu_history_reports() {
         esac
     done
 }
+
+# Standalone execution support
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    BASE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
+    export BASE_DIR
+    source "${BASE_DIR}/lib/common.sh"
+    load_config "${BASE_DIR}/config.conf"
+    source "${BASE_DIR}/modules/monitor.sh"
+    source "${BASE_DIR}/modules/alert.sh"
+    mkdir -p "${BASE_DIR}/data" "${BASE_DIR}/reports"
+    menu_history_reports
+fi

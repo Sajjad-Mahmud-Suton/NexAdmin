@@ -305,3 +305,31 @@ menu_search_process() {
         esac
     done
 }
+
+# Standalone execution support
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    BASE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
+    export BASE_DIR
+    source "${BASE_DIR}/lib/common.sh"
+    load_config "${BASE_DIR}/config.conf"
+    while true; do
+        clear
+        printf "%s=================================================================%s\n" "${COLOR_CYAN}" "${COLOR_RESET}"
+        printf "%s                PROCESS INSPECTION MODULE (STANDALONE)           %s\n" "${COLOR_BOLD}${COLOR_CYAN}" "${COLOR_RESET}"
+        printf "%s=================================================================%s\n" "${COLOR_CYAN}" "${COLOR_RESET}"
+        printf "  1) Process List\n"
+        printf "  2) Top 10 CPU / RAM Processes\n"
+        printf "  3) Search Process / Process Details\n"
+        printf "  0) Exit\n"
+        printf "%s-----------------------------------------------------------------%s\n" "${COLOR_DIM}" "${COLOR_RESET}"
+        printf "Enter choice [0-3]: "
+        read -r _pchoice || break
+        case "${_pchoice}" in
+            1) menu_process_list ;;
+            2) menu_top_processes ;;
+            3) menu_search_process ;;
+            0) break ;;
+            *) printf "%sInvalid option.%s\n" "${COLOR_RED}" "${COLOR_RESET}"; sleep 1 ;;
+        esac
+    done
+fi

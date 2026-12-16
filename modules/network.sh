@@ -208,3 +208,12 @@ menu_network_info() {
         esac
     done
 }
+
+# Standalone execution support
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    BASE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
+    export BASE_DIR
+    source "${BASE_DIR}/lib/common.sh"
+    load_config "${BASE_DIR}/config.conf"
+    menu_network_info
+fi

@@ -8,6 +8,7 @@
 #          automated retention lifecycle pruning, and Crontab scheduling.
 # ==============================================================================
 
+BASE_DIR="${BASE_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)}"
 BACKUP_DIR="${BASE_DIR}/backups"
 DATA_DIR="${BASE_DIR}/data"
 
@@ -504,3 +505,12 @@ menu_backup_restore() {
         esac
     done
 }
+
+# Standalone execution support
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    BASE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
+    export BASE_DIR
+    source "${BASE_DIR}/lib/common.sh"
+    load_config "${BASE_DIR}/config.conf"
+    menu_backup_restore
+fi

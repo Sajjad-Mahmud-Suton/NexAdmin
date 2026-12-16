@@ -8,6 +8,7 @@
 #          and manages a background daemon process.
 # ==============================================================================
 
+BASE_DIR="${BASE_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)}"
 ALERT_LOG="${BASE_DIR}/data/alerts.log"
 ALERT_PID_FILE="${BASE_DIR}/data/.alert_daemon.pid"
 
@@ -291,3 +292,14 @@ menu_alerts() {
         esac
     done
 }
+
+# Standalone execution support
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    BASE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
+    export BASE_DIR
+    source "${BASE_DIR}/lib/common.sh"
+    load_config "${BASE_DIR}/config.conf"
+    source "${BASE_DIR}/modules/monitor.sh"
+    mkdir -p "${BASE_DIR}/data"
+    menu_alerts
+fi
